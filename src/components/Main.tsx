@@ -1,4 +1,3 @@
-import './crazy.css';
 import { motion } from "motion/react"
 function Main(){
     return(
